@@ -1,0 +1,38 @@
+@import url(./vendor/normalize.css);
+@import url(./vendor/fonts.css);
+
+.content {
+  /* If there is extra space, the main content should fill it. */
+  flex-grow: 1;
+  flex-shrink: 0;
+
+  padding: 0 20px;
+}
+
+.page {
+  background: #fcf5e5;
+  font-family: Poppins, Arial, Helvetica, sans-serif;
+}
+
+.page__content {
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  display: flex;
+  flex-direction: column;
+  /* It's about time to tell students about sticky footer (in "Could be improved") */
+}
+
+.page__section {
+  width: 100%;
+  max-width: 1280px;
+  box-sizing: border-box;
+  position: relative;
+  margin: 0 auto;
+}
+
+@media screen and (max-width: 627px) {
+  .content {
+    padding: 0 16px;
+  }
+}
